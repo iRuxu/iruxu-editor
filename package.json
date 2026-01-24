@@ -19,7 +19,7 @@
         "highlight.js": "^11.7.0",
         "jquery": "^3.5.1",
         "katex": "^0.16.4",
-        "lodash": "^4.17.21",
+        "lodash": "^4.17.23",
         "sanitize-html": "^2.17.0",
         "uuid": "^9.0.1",
         "viewerjs": "^1.11.3",
