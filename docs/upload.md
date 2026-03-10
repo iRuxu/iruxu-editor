@@ -2,7 +2,7 @@
 
 ## Usage
 ```js
-import Upload from 'iruxu-editor/src/components/Upload.vue
+import Upload from 'iruxu-editor/src/components/Upload.vue'
 
 <Upload 
     :uploadFn="uploadFn" 

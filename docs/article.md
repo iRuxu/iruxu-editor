@@ -3,7 +3,7 @@
 ## Usage
 
 ```js
-import Article from 'iruxu-editor/src/components/Article.vue
+import Article from 'iruxu-editor/src/components/Article.vue';
 
 <Article
     :content="content"

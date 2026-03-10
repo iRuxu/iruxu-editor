@@ -1,9 +1,3 @@
-/*
- * @Author: iRuxu
- * @Date: 2026-01-04
- * @LastEditTime: 2026-01-04
- * @Description:config
- */
 const path = require("path");
 module.exports = {
     //❤️ Multiple pages ~

@@ -3,10 +3,10 @@
     "version": "0.0.1",
     "description": "Custom Tinymce、Article Renderer",
     "scripts": {
-        "serve": "npm run dev",
+        "dev": "npm run dev:vue & npm run dev:tinymce",
         "dev:vue": "vue-cli-service serve",
         "dev:tinymce": "serve -l 5120 ./tinymce",
-        "dev": "npm run dev:vue & npm run dev:tinymce",
+        "serve": "npm run dev",
         "build": "npx lessc -x ./tinymce/skins/content/default/content.less ./tinymce/skins/content/default/content.min.css",
         "lint": "vue-cli-service lint"
     },
